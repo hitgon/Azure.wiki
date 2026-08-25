@@ -11,4 +11,6 @@ Azure App Service is a fully managed web application hosting platform.
 This platform as a service (PaaS) offered by Azure allows you to focus on designing and building your app while Azure takes care of the infrastructure to run and scale your applications.
 
 https://learn.microsoft.com/en-us/training/modules/host-a-web-app-with-azure-app-service/2-create-a-web-app-in-the-azure-portal
+
+
 https://learn.microsoft.com/en-us/training/modules/host-a-web-app-with-azure-app-service/8-summary
